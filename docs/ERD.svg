@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="520" height="500" preserveAspectRatio="xMinYMin meet" viewBox="0 0 520 500" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="520" height="500"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-500)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 166,457 L 180,457 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="169" y="460.0" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,920) scale(1,-1)">N</text>
+			<text x="171" y="460.0" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,920) scale(1,-1)">1</text>
+			<path d="M 340,457 L 354,462.5 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="343" y="460.0" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,920) scale(1,-1)">1</text>
+			<text x="345" y="465.5" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,931) scale(1,-1)">N</text>
+			<path d="M 260,414 L 260,375 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="263.0" y="404" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,808) scale(1,-1)">1</text>
+			<text x="263.0" y="378" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,756) scale(1,-1)">N</text>
+			<path d="M 260,414 L 86,375 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="263.0" y="404" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,808) scale(1,-1)">1</text>
+			<text x="89.0" y="378" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,756) scale(1,-1)">N</text>
+			<path d="M 340,332 L 354,337.5 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="343" y="335.0" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,670) scale(1,-1)">1</text>
+			<text x="345" y="340.5" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,681) scale(1,-1)">N</text>
+			<path d="M 434,300 L 260,245 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="437.0" y="290" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,580) scale(1,-1)">N</text>
+			<text x="263.0" y="248" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,496) scale(1,-1)">1</text>
+			<path d="M 86,300 L 260,245 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="89.0" y="290" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,580) scale(1,-1)">N</text>
+			<text x="263.0" y="248" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,496) scale(1,-1)">1</text>
+			<path d="M 166,224 L 180,191 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="169" y="227.0" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,454) scale(1,-1)">1</text>
+			<text x="171" y="194.0" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,388) scale(1,-1)">N</text>
+			<path d="M 260,137 L 260,105 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="263.0" y="127" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,254) scale(1,-1)">1</text>
+			<text x="263.0" y="108" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,216) scale(1,-1)">N</text>
+			<path d="M 340,84 L 354,84 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="343" y="87.0" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,174) scale(1,-1)">N</text>
+			<text x="345" y="87.0" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,174) scale(1,-1)">1</text>
+			<rect x="6" y="414" width="160" height="86" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="6" y="484" width="160" height="16" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,12%,23%); fill-rule: evenodd;"/>
+			<text x="12" y="488" style="font-family: Helvetica-Bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,976) scale(1,-1)">REFRESH_TOKENS</text>
+			<text x="12" y="472" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,944) scale(1,-1)">id  int</text>
+			<text x="150.9715" y="472" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,944) scale(1,-1)">PK</text>
+			<text x="12" y="461" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,922) scale(1,-1)">user_id  int</text>
+			<text x="151.3355" y="461" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,922) scale(1,-1)">FK</text>
+			<text x="12" y="450" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,900) scale(1,-1)">token_hash  text  UNIQUE</text>
+			<text x="12" y="439" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,878) scale(1,-1)">family_id  uuid</text>
+			<text x="12" y="428" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,856) scale(1,-1)">revoked  bool</text>
+			<text x="12" y="417" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,834) scale(1,-1)">expires_at  timestamptz</text>
+			<rect x="180" y="414" width="160" height="86" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="180" y="484" width="160" height="16" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,12%,23%); fill-rule: evenodd;"/>
+			<text x="186" y="488" style="font-family: Helvetica-Bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,976) scale(1,-1)">USERS</text>
+			<text x="186" y="472" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,944) scale(1,-1)">id  int</text>
+			<text x="324.9715" y="472" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,944) scale(1,-1)">PK</text>
+			<text x="186" y="461" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,922) scale(1,-1)">name  varchar</text>
+			<text x="186" y="450" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,900) scale(1,-1)">email  varchar  UNIQUE</text>
+			<text x="186" y="439" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,878) scale(1,-1)">password_hash  text</text>
+			<text x="186" y="428" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,856) scale(1,-1)">role  enum</text>
+			<text x="186" y="417" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,834) scale(1,-1)">created_at  timestamptz</text>
+			<rect x="354" y="425" width="160" height="75" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="354" y="484" width="160" height="16" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,12%,23%); fill-rule: evenodd;"/>
+			<text x="360" y="488" style="font-family: Helvetica-Bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,976) scale(1,-1)">NOTIFICATIONS</text>
+			<text x="360" y="472" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,944) scale(1,-1)">id  int</text>
+			<text x="498.9715" y="472" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,944) scale(1,-1)">PK</text>
+			<text x="360" y="461" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,922) scale(1,-1)">user_id  int</text>
+			<text x="499.3355" y="461" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,922) scale(1,-1)">FK</text>
+			<text x="360" y="450" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,900) scale(1,-1)">message  text</text>
+			<text x="360" y="439" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,878) scale(1,-1)">is_read  bool</text>
+			<text x="360" y="428" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,856) scale(1,-1)">created_at  timestamptz</text>
+			<rect x="6" y="300" width="160" height="75" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="6" y="359" width="160" height="16" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,12%,23%); fill-rule: evenodd;"/>
+			<text x="12" y="363" style="font-family: Helvetica-Bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,726) scale(1,-1)">REVIEWS</text>
+			<text x="12" y="347" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,694) scale(1,-1)">id  int</text>
+			<text x="150.9715" y="347" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,694) scale(1,-1)">PK</text>
+			<text x="12" y="336" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,672) scale(1,-1)">book_id  int</text>
+			<text x="151.3355" y="336" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,672) scale(1,-1)">FK</text>
+			<text x="12" y="325" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,650) scale(1,-1)">user_id  int</text>
+			<text x="151.3355" y="325" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,650) scale(1,-1)">FK</text>
+			<text x="12" y="314" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,628) scale(1,-1)">rating  int (1-5)</text>
+			<text x="12" y="303" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,606) scale(1,-1)">comment  text</text>
+			<rect x="180" y="289" width="160" height="86" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="180" y="359" width="160" height="16" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,12%,23%); fill-rule: evenodd;"/>
+			<text x="186" y="363" style="font-family: Helvetica-Bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,726) scale(1,-1)">ORDERS</text>
+			<text x="186" y="347" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,694) scale(1,-1)">id  int</text>
+			<text x="324.9715" y="347" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,694) scale(1,-1)">PK</text>
+			<text x="186" y="336" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,672) scale(1,-1)">user_id  int</text>
+			<text x="325.3355" y="336" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,672) scale(1,-1)">FK</text>
+			<text x="186" y="325" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,650) scale(1,-1)">status  enum</text>
+			<text x="186" y="314" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,628) scale(1,-1)">total  numeric</text>
+			<text x="186" y="303" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,606) scale(1,-1)">shipping_address  text</text>
+			<text x="186" y="292" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,584) scale(1,-1)">created_at  timestamptz</text>
+			<rect x="354" y="300" width="160" height="75" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="354" y="359" width="160" height="16" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,12%,23%); fill-rule: evenodd;"/>
+			<text x="360" y="363" style="font-family: Helvetica-Bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,726) scale(1,-1)">ORDER_ITEMS</text>
+			<text x="360" y="347" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,694) scale(1,-1)">id  int</text>
+			<text x="498.9715" y="347" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,694) scale(1,-1)">PK</text>
+			<text x="360" y="336" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,672) scale(1,-1)">order_id  int</text>
+			<text x="499.3355" y="336" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,672) scale(1,-1)">FK</text>
+			<text x="360" y="325" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,650) scale(1,-1)">book_id  int</text>
+			<text x="499.3355" y="325" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,650) scale(1,-1)">FK</text>
+			<text x="360" y="314" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,628) scale(1,-1)">quantity  int</text>
+			<text x="360" y="303" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,606) scale(1,-1)">unit_price  numeric</text>
+			<rect x="180" y="137" width="160" height="108" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="180" y="229" width="160" height="16" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,12%,23%); fill-rule: evenodd;"/>
+			<text x="186" y="233" style="font-family: Helvetica-Bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,466) scale(1,-1)">BOOKS</text>
+			<text x="186" y="217" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,434) scale(1,-1)">id  int</text>
+			<text x="324.9715" y="217" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,434) scale(1,-1)">PK</text>
+			<text x="186" y="206" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,412) scale(1,-1)">title  varchar</text>
+			<text x="186" y="195" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,390) scale(1,-1)">isbn  varchar  UNIQUE</text>
+			<text x="186" y="184" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,368) scale(1,-1)">description  text</text>
+			<text x="186" y="173" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,346) scale(1,-1)">price  numeric</text>
+			<text x="186" y="162" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,324) scale(1,-1)">stock  int</text>
+			<text x="186" y="151" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,302) scale(1,-1)">cover_url  text</text>
+			<text x="186" y="140" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,280) scale(1,-1)">category_id  int</text>
+			<text x="325.3355" y="140" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,280) scale(1,-1)">FK</text>
+			<rect x="354" y="144" width="160" height="86" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="354" y="214" width="160" height="16" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,12%,23%); fill-rule: evenodd;"/>
+			<text x="360" y="218" style="font-family: Helvetica-Bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,436) scale(1,-1)">JOBS (queue)</text>
+			<text x="360" y="202" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,404) scale(1,-1)">id  int</text>
+			<text x="498.9715" y="202" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,404) scale(1,-1)">PK</text>
+			<text x="360" y="191" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,382) scale(1,-1)">type  varchar</text>
+			<text x="360" y="180" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,360) scale(1,-1)">payload  jsonb</text>
+			<text x="360" y="169" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,338) scale(1,-1)">status  varchar</text>
+			<text x="360" y="158" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,316) scale(1,-1)">attempts  int</text>
+			<text x="360" y="147" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,294) scale(1,-1)">run_at  timestamptz</text>
+			<rect x="6" y="203" width="160" height="42" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="6" y="229" width="160" height="16" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,12%,23%); fill-rule: evenodd;"/>
+			<text x="12" y="233" style="font-family: Helvetica-Bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,466) scale(1,-1)">CATEGORIES</text>
+			<text x="12" y="217" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,434) scale(1,-1)">id  int</text>
+			<text x="150.9715" y="217" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,434) scale(1,-1)">PK</text>
+			<text x="12" y="206" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,412) scale(1,-1)">name  varchar  UNIQUE</text>
+			<rect x="180" y="63" width="160" height="42" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="180" y="89" width="160" height="16" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,12%,23%); fill-rule: evenodd;"/>
+			<text x="186" y="93" style="font-family: Helvetica-Bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,186) scale(1,-1)">BOOK_AUTHORS</text>
+			<text x="186" y="77" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,154) scale(1,-1)">book_id  int</text>
+			<text x="314.5" y="77" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,154) scale(1,-1)">PK,FK</text>
+			<text x="186" y="66" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,132) scale(1,-1)">author_id  int</text>
+			<text x="314.5" y="66" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,132) scale(1,-1)">PK,FK</text>
+			<rect x="354" y="63" width="160" height="42" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="354" y="89" width="160" height="16" style="stroke: rgb(7%,12%,23%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,12%,23%); fill-rule: evenodd;"/>
+			<text x="360" y="93" style="font-family: Helvetica-Bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,186) scale(1,-1)">AUTHORS</text>
+			<text x="360" y="77" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,154) scale(1,-1)">id  int</text>
+			<text x="498.9715" y="77" style="font-family: Helvetica-Bold; font-size: 6.5px;fill: rgb(5%,41%,41%); stroke:none;" transform="translate(0,154) scale(1,-1)">PK</text>
+			<text x="360" y="66" style="font-family: Times-Roman; font-size: 7px;fill: rgb(7%,12%,23%); stroke:none;" transform="translate(0,132) scale(1,-1)">name  varchar</text>
+		</g>
+	</g>
+</svg>

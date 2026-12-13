@@ -1,0 +1,29 @@
+# Render Blueprint for the backend API. The database lives on Neon (managed PostgreSQL).
+services:
+  - type: web
+    name: pagewise-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm run start:prod   # applies pending DB migrations, then starts the server
+    healthCheckPath: /api/health
+    autoDeploy: false                  # deploys are triggered by the GitHub Actions workflow after tests pass
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DB_SSL
+        value: "true"
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_ACCESS_SECRET
+        generateValue: true
+      - key: FRONTEND_URL
+        sync: false
+      - key: CLOUDINARY_URL
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false

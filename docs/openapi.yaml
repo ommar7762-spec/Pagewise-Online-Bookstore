@@ -1,0 +1,442 @@
+openapi: 3.0.3
+info:
+  title: Pagewise Bookstore API
+  version: 1.0.0
+  description: |
+    REST API for the Pagewise online bookstore. All business endpoints live under `/api/v1`.
+    Authenticated endpoints expect `Authorization: Bearer <accessToken>`.
+    Errors always use the shape `{ "error": { "code": "...", "message": "...", "details": [...] } }`.
+servers:
+  - url: http://localhost:4000
+    description: Local development
+  - url: https://YOUR-API.onrender.com
+    description: Production (replace with your URL)
+tags:
+  - name: Auth
+  - name: Books
+  - name: Catalog
+  - name: Orders
+  - name: Reviews
+  - name: Notifications
+  - name: Admin
+security:
+  - bearerAuth: []
+paths:
+  /api/health:
+    get:
+      summary: Health check (database connectivity)
+      security: []
+      responses:
+        '200': { description: Service and database are up }
+        '503': { description: Database unreachable }
+  /api/v1/auth/register:
+    post:
+      tags: [Auth]
+      summary: Register a new customer account
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/RegisterRequest' }
+      responses:
+        '201': { description: Account created, content: { application/json: { schema: { $ref: '#/components/schemas/Session' } } } }
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '409': { description: Email already registered }
+        '429': { $ref: '#/components/responses/RateLimited' }
+  /api/v1/auth/login:
+    post:
+      tags: [Auth]
+      summary: Log in
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/LoginRequest' }
+      responses:
+        '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/Session' } } } }
+        '401': { description: Invalid email or password }
+        '429': { $ref: '#/components/responses/RateLimited' }
+  /api/v1/auth/refresh:
+    post:
+      tags: [Auth]
+      summary: Exchange a refresh token for a new token pair (rotation; reuse revokes the family)
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { type: object, required: [refreshToken], properties: { refreshToken: { type: string } } }
+      responses:
+        '200': { description: New tokens, content: { application/json: { schema: { $ref: '#/components/schemas/Session' } } } }
+        '401': { description: Invalid, expired or re-used refresh token }
+  /api/v1/auth/logout:
+    post:
+      tags: [Auth]
+      summary: Revoke the refresh-token family
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { type: object, required: [refreshToken], properties: { refreshToken: { type: string } } }
+      responses:
+        '204': { description: Logged out }
+  /api/v1/auth/me:
+    get:
+      tags: [Auth]
+      summary: Current user
+      responses:
+        '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/User' } } } }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+  /api/v1/books:
+    get:
+      tags: [Books]
+      summary: List books (paginated, searchable, filterable)
+      security: []
+      parameters:
+        - { name: page, in: query, schema: { type: integer, minimum: 1, default: 1 } }
+        - { name: limit, in: query, schema: { type: integer, minimum: 1, maximum: 50, default: 12 } }
+        - { name: q, in: query, description: Matches title, ISBN or author name, schema: { type: string } }
+        - { name: category, in: query, schema: { type: integer } }
+        - { name: author, in: query, schema: { type: integer } }
+        - { name: minPrice, in: query, schema: { type: number } }
+        - { name: maxPrice, in: query, schema: { type: number } }
+        - { name: inStock, in: query, schema: { type: string, enum: ['true', 'false'] } }
+        - { name: sort, in: query, schema: { type: string, enum: [newest, price_asc, price_desc, title], default: newest } }
+      responses:
+        '200':
+          description: A page of books
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { type: array, items: { $ref: '#/components/schemas/Book' } }
+                  meta: { $ref: '#/components/schemas/PageMeta' }
+        '400': { $ref: '#/components/responses/ValidationError' }
+    post:
+      tags: [Books]
+      summary: Create a book (staff, admin)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/BookInput' }
+      responses:
+        '201': { description: Created, content: { application/json: { schema: { $ref: '#/components/schemas/Book' } } } }
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '409': { description: ISBN already exists or referenced category/author does not exist }
+  /api/v1/books/{id}:
+    parameters:
+      - { name: id, in: path, required: true, schema: { type: integer } }
+    get:
+      tags: [Books]
+      summary: Get one book
+      security: []
+      responses:
+        '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/Book' } } } }
+        '404': { $ref: '#/components/responses/NotFound' }
+    put:
+      tags: [Books]
+      summary: Replace a book's data (staff, admin)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/BookInput' }
+      responses:
+        '200': { description: Updated, content: { application/json: { schema: { $ref: '#/components/schemas/Book' } } } }
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '404': { $ref: '#/components/responses/NotFound' }
+    delete:
+      tags: [Books]
+      summary: Delete a book (staff, admin)
+      responses:
+        '204': { description: Deleted }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '404': { $ref: '#/components/responses/NotFound' }
+        '409': { description: Book is referenced by existing orders }
+  /api/v1/books/{id}/cover:
+    post:
+      tags: [Books]
+      summary: Upload a cover image to cloud storage (staff, admin)
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer } }
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                cover: { type: string, format: binary, description: JPEG, PNG or WebP, max 2 MB }
+      responses:
+        '200': { description: Book with updated cover_url, content: { application/json: { schema: { $ref: '#/components/schemas/Book' } } } }
+        '400': { description: Missing, invalid or too large file }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '503': { description: Cloud storage not configured }
+  /api/v1/books/{id}/reviews:
+    parameters:
+      - { name: id, in: path, required: true, schema: { type: integer } }
+    get:
+      tags: [Reviews]
+      summary: List a book's reviews (paginated)
+      security: []
+      parameters:
+        - { name: page, in: query, schema: { type: integer, default: 1 } }
+        - { name: limit, in: query, schema: { type: integer, default: 5, maximum: 20 } }
+      responses:
+        '200': { description: OK }
+    post:
+      tags: [Reviews]
+      summary: Review a book (once per user)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [rating]
+              properties:
+                rating: { type: integer, minimum: 1, maximum: 5 }
+                comment: { type: string, maxLength: 1000 }
+      responses:
+        '201': { description: Created }
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '409': { description: Already reviewed }
+  /api/v1/categories:
+    get:
+      tags: [Catalog]
+      summary: List categories with book counts
+      security: []
+      responses:
+        '200': { description: OK }
+    post:
+      tags: [Catalog]
+      summary: Create a category (staff, admin)
+      requestBody:
+        required: true
+        content: { application/json: { schema: { type: object, required: [name], properties: { name: { type: string } } } } }
+      responses:
+        '201': { description: Created }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '409': { description: Name already exists }
+  /api/v1/authors:
+    get:
+      tags: [Catalog]
+      summary: List or search authors
+      security: []
+      parameters:
+        - { name: q, in: query, schema: { type: string } }
+      responses:
+        '200': { description: OK }
+    post:
+      tags: [Catalog]
+      summary: Create an author (staff, admin)
+      requestBody:
+        required: true
+        content: { application/json: { schema: { type: object, required: [name], properties: { name: { type: string } } } } }
+      responses:
+        '201': { description: Created }
+        '403': { $ref: '#/components/responses/Forbidden' }
+  /api/v1/orders:
+    post:
+      tags: [Orders]
+      summary: Place an order (any authenticated user)
+      description: Runs in one transaction - locks books, validates stock, decrements it, queues the confirmation email and creates a notification.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/OrderInput' }
+      responses:
+        '201': { description: Created, content: { application/json: { schema: { $ref: '#/components/schemas/Order' } } } }
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '404': { description: A book does not exist }
+        '409': { description: Insufficient stock }
+    get:
+      tags: [Orders]
+      summary: List orders (customers - own orders; staff/admin - all)
+      parameters:
+        - { name: page, in: query, schema: { type: integer, default: 1 } }
+        - { name: limit, in: query, schema: { type: integer, default: 10, maximum: 50 } }
+        - { name: status, in: query, schema: { type: string, enum: [pending, processing, shipped, delivered, cancelled] } }
+        - { name: q, in: query, description: Staff only - customer name/email or order id, schema: { type: string } }
+        - { name: from, in: query, schema: { type: string, format: date } }
+        - { name: to, in: query, schema: { type: string, format: date } }
+      responses:
+        '200': { description: A page of orders }
+  /api/v1/orders/{id}:
+    get:
+      tags: [Orders]
+      summary: Get an order (owner, staff or admin)
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer } }
+      responses:
+        '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/Order' } } } }
+        '404': { $ref: '#/components/responses/NotFound' }
+  /api/v1/orders/{id}/status:
+    patch:
+      tags: [Orders]
+      summary: Change order status (staff, admin)
+      description: 'Allowed: pending -> processing | cancelled; processing -> shipped | cancelled; shipped -> delivered.'
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [status]
+              properties:
+                status: { type: string, enum: [pending, processing, shipped, delivered, cancelled] }
+      responses:
+        '200': { description: Updated order }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '404': { $ref: '#/components/responses/NotFound' }
+        '409': { description: Invalid status transition }
+  /api/v1/notifications:
+    get:
+      tags: [Notifications]
+      summary: Latest 20 notifications of the current user and unread count
+      responses:
+        '200': { description: OK }
+  /api/v1/notifications/read-all:
+    patch:
+      tags: [Notifications]
+      summary: Mark all notifications as read
+      responses:
+        '204': { description: Done }
+  /api/v1/users:
+    get:
+      tags: [Admin]
+      summary: List users (admin)
+      parameters:
+        - { name: page, in: query, schema: { type: integer } }
+        - { name: limit, in: query, schema: { type: integer } }
+        - { name: q, in: query, schema: { type: string } }
+        - { name: role, in: query, schema: { type: string, enum: [admin, staff, customer] } }
+      responses:
+        '200': { description: A page of users }
+        '403': { $ref: '#/components/responses/Forbidden' }
+  /api/v1/users/{id}/role:
+    patch:
+      tags: [Admin]
+      summary: Change a user's role (admin; not your own)
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { type: object, required: [role], properties: { role: { type: string, enum: [admin, staff, customer] } } }
+      responses:
+        '200': { description: Updated user }
+        '400': { description: Cannot change own role }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '404': { $ref: '#/components/responses/NotFound' }
+  /api/v1/admin/stats:
+    get:
+      tags: [Admin]
+      summary: Dashboard metrics (staff, admin)
+      responses:
+        '200':
+          description: Aggregated statistics
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  totals: { type: object, properties: { users: { type: integer }, books: { type: integer }, orders: { type: integer }, revenue: { type: number } } }
+                  ordersByStatus: { type: array, items: { type: object, properties: { status: { type: string }, count: { type: integer } } } }
+                  revenueByDay: { type: array, items: { type: object, properties: { day: { type: string }, revenue: { type: number }, orders: { type: integer } } } }
+                  topBooks: { type: array, items: { type: object, properties: { id: { type: integer }, title: { type: string }, sold: { type: integer } } } }
+        '403': { $ref: '#/components/responses/Forbidden' }
+components:
+  securitySchemes:
+    bearerAuth: { type: http, scheme: bearer, bearerFormat: JWT }
+  responses:
+    ValidationError: { description: Request data failed validation (code VALIDATION_ERROR) }
+    Unauthorized: { description: Missing or invalid access token }
+    Forbidden: { description: Authenticated but the role is not allowed }
+    NotFound: { description: Resource not found }
+    RateLimited: { description: Too many requests }
+  schemas:
+    RegisterRequest:
+      type: object
+      required: [name, email, password]
+      properties:
+        name: { type: string, minLength: 2, maxLength: 100 }
+        email: { type: string, format: email }
+        password: { type: string, minLength: 8, maxLength: 72, description: Must contain a letter and a number }
+    LoginRequest:
+      type: object
+      required: [email, password]
+      properties: { email: { type: string, format: email }, password: { type: string } }
+    User:
+      type: object
+      properties:
+        id: { type: integer }
+        name: { type: string }
+        email: { type: string }
+        role: { type: string, enum: [admin, staff, customer] }
+    Session:
+      type: object
+      properties:
+        user: { $ref: '#/components/schemas/User' }
+        accessToken: { type: string, description: JWT, valid 15 minutes }
+        refreshToken: { type: string, description: Opaque single-use token, valid 7 days }
+    PageMeta:
+      type: object
+      properties: { page: { type: integer }, limit: { type: integer }, total: { type: integer }, totalPages: { type: integer } }
+    Book:
+      type: object
+      properties:
+        id: { type: integer }
+        title: { type: string }
+        isbn: { type: string }
+        description: { type: string }
+        price: { type: number }
+        stock: { type: integer }
+        cover_url: { type: string, nullable: true }
+        category_id: { type: integer }
+        category_name: { type: string }
+        authors: { type: array, items: { type: object, properties: { id: { type: integer }, name: { type: string } } } }
+        avg_rating: { type: number }
+        review_count: { type: integer }
+    BookInput:
+      type: object
+      required: [title, isbn, price, stock, categoryId, authorIds]
+      properties:
+        title: { type: string, maxLength: 255 }
+        isbn: { type: string, pattern: '^[0-9X-]{10,17}$' }
+        description: { type: string, maxLength: 5000 }
+        price: { type: number, minimum: 0 }
+        stock: { type: integer, minimum: 0 }
+        categoryId: { type: integer }
+        authorIds: { type: array, minItems: 1, items: { type: integer } }
+    OrderInput:
+      type: object
+      required: [items, shippingAddress]
+      properties:
+        items:
+          type: array
+          minItems: 1
+          items: { type: object, required: [bookId, quantity], properties: { bookId: { type: integer }, quantity: { type: integer, minimum: 1, maximum: 20 } } }
+        shippingAddress: { type: string, minLength: 10, maxLength: 500 }
+    Order:
+      type: object
+      properties:
+        id: { type: integer }
+        status: { type: string }
+        total: { type: number }
+        shipping_address: { type: string }
+        created_at: { type: string, format: date-time }
+        customer_name: { type: string }
+        items: { type: array, items: { type: object, properties: { book_id: { type: integer }, title: { type: string }, quantity: { type: integer }, unit_price: { type: number } } } }
